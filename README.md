@@ -1,4 +1,4 @@
-# Weather Forecast App (with SQLite DB)
+# Weather Forecast App (with MySQL DB)
 
 Run with:
 pip install -r requirements.txt
